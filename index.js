@@ -1,17 +1,18 @@
 let select=document.getElementById("select");
 select.addEventListener('click',(e)=>{
 e.preventDefault();
-console.log(select);
+const select=document.getElementById("select").value;
+console.log("your language:",select);
 alert("your language have been changed");
 })
 let myForm=document.getElementById("myForm");
 myForm.addEventListener('submit',(e)=>{
     e.preventDefault();
-    const FullName=document.getElementById("FullName");
-    const email=document.getElementById("email");
-    const textarea=document.getElementById("textarea");
-    const password=document.getElementById("password");
-    console.log(FullName,email,password);
+    const FullName=document.getElementById("FullName").value;
+    const email=document.getElementById("email").value;
+    const Message=document.getElementById("Message").value;
+    const password=document.getElementById("password").value;
+    console.log("my details:",FullName+",",email+",",Message+",",password);
     {
         alert("your message has been success fully send!")
     }
@@ -20,22 +21,22 @@ let myForm1=document.getElementById("myForm");
 myForm.addEventListener('reset',()=>{
     const FullName=document.getElementById("FullName");
     const email=document.getElementById("email");
-    const textarea=document.getElementById("textarea");
+    const Message=document.getElementById("Message");
     const password=document.getElementById("password");
-    console.log("contact-details:",FullName,email,textarea,password);
+    console.log("contact-details:",('nul'),('nul'),('nul'),('nul'));
     alert("back to blank field!")
 })
 let search=document.getElementById("search");
 search.addEventListener('clear',(e)=>
 {
     e.preventDefault();
-    const search=document.getElementById("search");
+    const search=document.getElementById("search").value;
     console.log(search);
 })
 let search1=document.getElementById("search");
 search.addEventListener('click',()=>
 {
-    const search=document.getElementById("search");
+    const search=document.getElementById("search").value;
     console.log(search);
     {
         alert("search every things.");
@@ -45,7 +46,7 @@ search.addEventListener('click',()=>
     }
 })
 let download=document.getElementById("download");
-download.addEventListener(('db click'),(e)=>
+download.addEventListener(('click'),(e)=>
 {
     e.preventDefault();
     const download=document.getElementById("download");
